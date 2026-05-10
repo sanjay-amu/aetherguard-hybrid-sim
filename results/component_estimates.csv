@@ -1,0 +1,5 @@
+name,tool,metric,value,notes
+FPGA HIT parser + quantized encoder,Vitis HLS C-synthesis estimate,Cycle latency,14 cycles (43.75 ns at 320 MHz),Replace with the exact HLS report once synthesis is run.
+Peer-to-peer transfer,Analytical/ns-3 equivalent model,DMA delay,1.20 us,"Models packet descriptor plus compact feature vector transfer, not a full payload copy."
+GPU NIT Transformer,PyTorch benchmark + target scaling,Projected service time,3.50 us,Use the supplied benchmark script to replace this default with local measurements.
+System simulator,Discrete-event queueing model,Offered load,"100 Gbps, 24.41 Mpps",Arrival interval is derived from packet size and target link rate.

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #17202a; font-size: 14px; }
+    .title { font-size: 22px; font-weight: 700; }
+    .axis { stroke: #17202a; stroke-width: 1.5; }
+    .grid { stroke: #d9e1e8; stroke-width: 1; }
+    .hybrid { fill: none; stroke: #067a6f; stroke-width: 4; }
+    .baseline { fill: none; stroke: #9b2c2c; stroke-width: 4; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="72" y="24" class="title">P99 Latency Under 100Gbps-Class Offered Load</text>
+  <text x="72.0" y="496" text-anchor="middle">10</text><line x1="72.0" y1="36" x2="72.0" y2="458" class="grid"/>
+<text x="204.0" y="496" text-anchor="middle">25</text><line x1="204.0" y1="36" x2="204.0" y2="458" class="grid"/>
+<text x="336.0" y="496" text-anchor="middle">40</text><line x1="336.0" y1="36" x2="336.0" y2="458" class="grid"/>
+<text x="512.0" y="496" text-anchor="middle">60</text><line x1="512.0" y1="36" x2="512.0" y2="458" class="grid"/>
+<text x="688.0" y="496" text-anchor="middle">80</text><line x1="688.0" y1="36" x2="688.0" y2="458" class="grid"/>
+<text x="864.0" y="496" text-anchor="middle">100</text><line x1="864.0" y1="36" x2="864.0" y2="458" class="grid"/>
+  <text x="60" y="462.0" text-anchor="end">0.0</text><line x1="72" y1="458.0" x2="864" y2="458.0" class="grid"/><text x="60" y="377.6" text-anchor="end">2.1</text><line x1="72" y1="373.6" x2="864" y2="373.6" class="grid"/><text x="60" y="293.2" text-anchor="end">4.1</text><line x1="72" y1="289.2" x2="864" y2="289.2" class="grid"/><text x="60" y="208.8" text-anchor="end">6.2</text><line x1="72" y1="204.8" x2="864" y2="204.8" class="grid"/><text x="60" y="124.4" text-anchor="end">8.2</text><line x1="72" y1="120.4" x2="864" y2="120.4" class="grid"/><text x="60" y="40.0" text-anchor="end">10.3</text><line x1="72" y1="36.0" x2="864" y2="36.0" class="grid"/>
+  <line x1="72" y1="458" x2="864" y2="458" class="axis"/>
+  <line x1="72" y1="36" x2="72" y2="458" class="axis"/>
+  <polyline points="72.00,81.21 204.00,81.21 336.00,81.21 512.00,81.21 688.00,81.21 864.00,81.21" class="baseline"/>
+  <polyline points="72.00,262.70 204.00,262.68 336.00,262.64 512.00,262.49 688.00,262.13 864.00,261.46" class="hybrid"/>
+  <text x="450.0" y="514" text-anchor="middle">Offered link rate (Gbps)</text>
+  <text x="18" y="260.0" transform="rotate(-90 18 260.0)" text-anchor="middle">P99 latency (us)</text>
+  <rect x="620" y="54" width="220" height="74" rx="6" fill="#ffffff" stroke="#c9d3dc"/>
+  <line x1="640" y1="78" x2="696" y2="78" class="hybrid"/>
+  <text x="708" y="83">FPGA-GPU hybrid</text>
+  <line x1="640" y1="106" x2="696" y2="106" class="baseline"/>
+  <text x="708" y="111">Software baseline</text>
+</svg>

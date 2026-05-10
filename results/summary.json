@@ -1,0 +1,50 @@
+{
+  "config": {
+    "packets": 250000,
+    "data_rate_gbps": 100.0,
+    "clock_mhz": 320.0,
+    "fpga_cycles": 14,
+    "packet_bytes": 512,
+    "suspicious_rate": 0.02,
+    "dma_ns": 1200.0,
+    "gpu_projected_ns": 3500.0,
+    "gpu_jitter_ns": 260.0,
+    "gpu_servers": 4,
+    "fpga_jitter_ns": 1.5,
+    "software_base_ns": 2650.0,
+    "software_jitter_ns": 1700.0,
+    "software_tail_probability": 0.018,
+    "software_tail_scale_ns": 6500.0,
+    "software_servers": 96,
+    "seed": 42
+  },
+  "hybrid": {
+    "architecture": "AetherGuard FPGA-GPU hybrid",
+    "packets": 250000,
+    "suspicious_packets": 5000,
+    "throughput_gbps": 99.99999999999999,
+    "mean_us": 0.13976897668467247,
+    "p50_us": 0.04378552451968426,
+    "p95_us": 0.04656198162394575,
+    "p99_us": 4.781544195059403,
+    "p999_us": 5.515949446170825,
+    "max_us": 8.764271988362074,
+    "energy_nj_per_packet": 49.0
+  },
+  "software_baseline": {
+    "architecture": "Software kernel-bypass baseline",
+    "packets": 250000,
+    "suspicious_packets": 5044,
+    "throughput_gbps": 99.99999999999999,
+    "mean_us": 2.9810319615950056,
+    "p50_us": 2.7286251508184938,
+    "p95_us": 5.999511049789207,
+    "p99_us": 9.166898810644682,
+    "p999_us": 21.73562498832309,
+    "max_us": 63.0733591669742,
+    "energy_nj_per_packet": 122.8
+  },
+  "p99_reduction_percent": 47.83902065650564,
+  "sensitivity_rows": 18,
+  "ablation_rows": 5
+}
